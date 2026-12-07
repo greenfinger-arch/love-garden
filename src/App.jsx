@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import styled, { keyframes } from "styled-components";
 import { GlobalStyle, Petal, BGMControl } from "./GlobalStyle";
 import { zodiacData } from "./zodiacData";
+import bgmFile from "./assets/bgm.mp3";
 
 // --- 애니메이션 정의 ---
 const fadeInUp = keyframes`
@@ -123,7 +124,7 @@ const App = () => {
     return (
         <>
             <GlobalStyle />
-            <audio ref={audioRef} src="/assets/bgm.mp3" loop preload="auto" />
+            <audio ref={audioRef} src={bgmFile} loop preload="auto" />
             {petals}
 
             <BGMControl
@@ -138,7 +139,7 @@ const App = () => {
                     <InputCard>
                         <HeaderArea>
                             {/* 하트 대신 로고 적용 */}
-                            <MainLogo src="/logo.png" alt="인연의 정원 로고" />
+                            <MainLogo src="/love-garden/logo.png" alt="인연의 정원 로고" />
                             <MainTitle>인연의 정원</MainTitle>
                             <SubTitle>
                                 당신의 사랑이 피어날 시간을 찾아드려요
